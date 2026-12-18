@@ -1,14 +1,16 @@
-# <a href="https://www.linkedin.com/in/long-nguyen-b0b2b3138/">Long Nguyen</a>'s IT and Cybersecurity Project Portfolio 🔐
+# <a href="https://www.linkedin.com/in/longnguyen-it">Long Nguyen</a>'s IT and Cybersecurity Portfolio
 
-I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
+These projects document my work in vulnerability management, threat hunting, and incident response. They include the steps I followed, the issues I investigated, and the results from each lab.
+
+My [main portfolio](https://github.com/AidenNguyenCyber) also includes Windows Server, Azure, identity, and automation projects.
 
 
-## ⚠️ Vulnerability Management Projects
+## Vulnerability Management
 
 - **[Vulnerability Management Program Implementation](https://github.com/AidenNguyenCyber/vulnerability-management-program)**
 - **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/AidenNguyenCyber/programmatic-vulnerability-remediations)**
 
-## 🚨 Threat Hunting and Security Operations
+## Threat Hunting and Security Operations
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/legrado/threat-hunting-scenario-tor)**
 - **[Microsoft Defender Endpoint Compromise Investigation](https://github.com/AidenNguyenCyber/microsoft-defender-incident-investigation)**
@@ -16,14 +18,9 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 <hr/>
 
-## 🤳 Connect With Me
+## Connect With Me
 
-[<img align="left" alt="___________ | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="Long Nguyen on LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
 
-[linkedin]: https://www.linkedin.com/in/long-nguyen-b0b2b3138/
-
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
+[linkedin]: https://www.linkedin.com/in/longnguyen-it
